@@ -1,0 +1,23 @@
+★Password Manager Backup★
+   Creation date:2026-01-03 21:37:39
+------------------------------------
+・name:Google
+・id:example@gmail.com
+・password:password123
+・mail:example@gmail.com
+・memo:Personal Google account
+・category:Web
+------------------------------------
+・name:GitHub
+・id:example
+・password:gh_pass
+・memo:Work repository access
+Second line of memo is preserved
+・category:Work
+------------------------------------
+・name:Bank Site
+・id:user123
+・id2:account-456
+・password:securepass
+・memo:Two-factor authentication enabled
+・category:Finance
